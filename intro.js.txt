@@ -1,0 +1,9 @@
+// intro.js
+
+const name = "Eben";          // change if you want
+const age = 0;               // replace with your actual age
+const favoriteLanguage = "JavaScript"; // change if needed
+
+console.log("Name:", name);
+console.log("Age:", age);
+console.log("Favorite Programming Language:", favoriteLanguage);
